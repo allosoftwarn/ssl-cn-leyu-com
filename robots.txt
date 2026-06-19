@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://allosoftwarn.github.io/ssl-cn-leyu-com/sitemap.xml

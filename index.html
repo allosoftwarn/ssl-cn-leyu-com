@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>一段关于 leyu 的背景梳理</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #f8f7f4;
+      font-family: 'Segoe UI', 'PingFang SC', Roboto, system-ui, -apple-system, sans-serif;
+      color: #1e1e1c;
+      line-height: 1.7;
+      padding: 0 1.5rem;
+    }
+
+    .page {
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 3.5rem 0 4rem 0;
+    }
+
+    .intro-sentence {
+      font-size: 1.6rem;
+      font-weight: 350;
+      letter-spacing: 0.02em;
+      color: #2b2b28;
+      margin-bottom: 2rem;
+      border-left: 3px solid #b5a996;
+      padding-left: 1.2rem;
+    }
+
+    .intro-sentence span {
+      font-weight: 470;
+    }
+
+    .context-block {
+      margin: 2.5rem 0 2rem 0;
+    }
+
+    .context-block p {
+      margin-bottom: 1.4rem;
+      font-size: 1rem;
+      color: #2f2e2b;
+    }
+
+    .feature-list {
+      background: #ffffffd9;
+      backdrop-filter: blur(2px);
+      border-radius: 20px;
+      padding: 1.8rem 2rem 2rem 2rem;
+      margin: 2.8rem 0 2.8rem 0;
+      box-shadow: 0 0 0 1px #e2ddd6, 0 4px 12px rgba(0,0,0,0.02);
+    }
+
+    .feature-list h3 {
+      font-size: 1.1rem;
+      font-weight: 500;
+      letter-spacing: 0.4px;
+      color: #4b4742;
+      margin-bottom: 1.2rem;
+      border-bottom: 1px solid #e7e2db;
+      padding-bottom: 0.6rem;
+    }
+
+    .feature-list ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .feature-list ul li {
+      padding: 0.7rem 0 0.7rem 1.8rem;
+      position: relative;
+      font-size: 0.98rem;
+      color: #302e2b;
+      border-bottom: 1px solid #f0ece6;
+    }
+
+    .feature-list ul li:last-child {
+      border-bottom: none;
+    }
+
+    .feature-list ul li::before {
+      content: "▹";
+      position: absolute;
+      left: 0;
+      color: #9e9386;
+      font-size: 1.1rem;
+    }
+
+    .closing-note {
+      margin-top: 2.8rem;
+      padding-top: 1.8rem;
+      border-top: 1px solid #e2ddd6;
+      font-size: 0.98rem;
+      color: #3d3b37;
+    }
+
+    .closing-note p {
+      margin-bottom: 1rem;
+    }
+
+    .link-inline {
+      color: #5b554b;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      text-decoration-thickness: 1px;
+      text-decoration-color: #c4b9ab;
+      font-weight: 450;
+      transition: color 0.2s, text-decoration-color 0.2s;
+    }
+
+    .link-inline:hover {
+      color: #2b2824;
+      text-decoration-color: #7f7569;
+    }
+
+    .quiet-tip {
+      background: #f1eee9;
+      border-radius: 40px;
+      padding: 0.3rem 1.2rem;
+      display: inline-block;
+      font-size: 0.85rem;
+      color: #5e5a53;
+      letter-spacing: 0.3px;
+      margin: 0.8rem 0 0.2rem 0;
+    }
+
+    @media (max-width: 480px) {
+      body {
+        padding: 0 1.2rem;
+      }
+      .page {
+        padding: 2.2rem 0 3rem 0;
+      }
+      .intro-sentence {
+        font-size: 1.3rem;
+        padding-left: 1rem;
+      }
+      .feature-list {
+        padding: 1.4rem 1.2rem 1.6rem 1.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <div class="intro-sentence">
+      有些词，看似平常，<br>背后却连着一段被认真梳理过的脉络。
+    </div>
+
+    <div class="context-block">
+      <p>
+        当<span style="font-weight:470;">leyu</span>这个关键词逐渐出现在不同语境里，它代表的往往不只是一个名字，而是一套已经稳定运行的结构——从交互逻辑到内容组织，从访问体验到信息保障。花一点时间了解它的具体构成，比印象式的判断更有意义。
+      </p>
+      <p>
+        围绕 <a href="https://ssl-cn-leyu.com" class="link-inline">leyu</a> 展开的页面体系，采用了清晰的层级和分区，视觉上偏向低调与实用。没有多余的装饰元素，重点落在信息本身的易读性和操作路径的明确性上。整体给人的感觉是：先想清楚再搭建，而不是边做边改。
+      </p>
+    </div>
+
+    <div class="feature-list">
+      <h3>从结构上看，几个值得留意的细节</h3>
+      <ul>
+        <li>导航与内容分区之间有明显的逻辑递进，不是单纯的卡片堆叠</li>
+        <li>文字区块的间距经过控制，阅读时不会产生拥挤或跳脱感</li>
+        <li>关键功能入口保持一致的视觉权重，没有用颜色或动画刻意强调某一点</li>
+        <li>页面底部保留必要的说明与指引，信息完整性高于一切噱头</li>
+      </ul>
+    </div>
+
+    <div class="closing-note">
+      <p>
+        这些看起来并不花哨的设定，恰恰是长期维护一个站点最需要的基础。与其追逐每三个月变化一次的流行布局，不如先确保每个页面都能被安静地阅读、顺畅地使用。
+      </p>
+      <p>
+        如果你恰好也在整理或评估类似的结构，不妨把 <a href="https://ssl-cn-leyu.com" class="link-inline">leyu</a> 作为一个观察样本——它并不喧哗，但每个区块都经过比例和内容的权衡。认真看过，自然会有一个自己的判断。
+      </p>
+      <div class="quiet-tip">一份简单的梳理 · 2025</div>
+    </div>
+  </div>
+</body>
+</html>
